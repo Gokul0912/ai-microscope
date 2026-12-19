@@ -1,0 +1,35 @@
+{
+  "items": 4,
+  "max_new_tokens": 512,
+  "precisions": {
+    "nf4": {
+      "correct_flexible": 4,
+      "correct_strict": 0,
+      "parse_failure_flexible": 0,
+      "parse_failure_strict": 4,
+      "truncated": 0
+    },
+    "int8": {
+      "correct_flexible": 4,
+      "correct_strict": 2,
+      "parse_failure_flexible": 0,
+      "parse_failure_strict": 2,
+      "truncated": 0
+    }
+  },
+  "paired": {
+    "correct_flexible": {
+      "int8_right_nf4_wrong": [],
+      "nf4_right_int8_wrong": [],
+      "mcnemar_exact_p": 1.0
+    },
+    "correct_strict": {
+      "int8_right_nf4_wrong": [
+        "gsm8k-main-test-0017",
+        "gsm8k-main-test-0031"
+      ],
+      "nf4_right_int8_wrong": [],
+      "mcnemar_exact_p": 0.5
+    }
+  }
+}

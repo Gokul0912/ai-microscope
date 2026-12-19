@@ -1,0 +1,10 @@
+{
+  "mode": "smoke-4",
+  "split": "C:\\AI_Research\\ai-microscope\\splits\\gsm8k-main-test-seed2612.json",
+  "dataset_sha256": "3730d312f6e3440559ace48831e51066acaca737f6eabec99bccb9e4b3c39d14",
+  "model": "C:\\AI_Research\\models\\Llama-3.2-3B-Instruct",
+  "max_new_tokens": 512,
+  "decoding": "greedy",
+  "instruction": "Solve the following math problem. Think step by step, then write the final answer on the last line in the form \"#### <number>\".\n\nQuestion: ",
+  "template": "llama3"
+}

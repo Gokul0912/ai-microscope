@@ -1,0 +1,93 @@
+id,gold,reason,nf4_flexible,nf4_strict,nf4_truncated,int8_flexible,int8_strict,int8_truncated,nf4_output,int8_output
+gsm8k-main-test-0017,57500,discordant_strict;nf4_parse_failure;nf4_strict_vs_flexible,57500,,False,57500,57500,False,"To find Jill's annual salary, we need to calculate her earnings from teaching and coaching, then add them together.
+
+First, let's calculate her earnings from teaching:
+35 hours/week x $20/hour = $700/week
+$700/week x 50 weeks/year = $35,000/year
+
+Next, let's calculate her earnings from coaching:
+15 hours/week x $30/hour = $450/week
+$450/week x 50 weeks/year = $22,500/year
+
+Now, let's add her earnings from teaching and coaching together:
+$35,000/year + $22,500/year = $57,500/year
+
+Therefore, Jill's annual salary is $57,500.","To find Jill's annual salary, we need to calculate her earnings from teaching and coaching separately, and then add them together.
+
+First, let's calculate her earnings from teaching:
+35 hours/week x $20/hour = $700/week
+Since she works 50 weeks a year, her annual earnings from teaching are:
+$700/week x 50 weeks/year = $35,000/year
+
+Next, let's calculate her earnings from coaching:
+15 hours/week x $30/hour = $450/week
+Since she works 50 weeks a year, her annual earnings from coaching are:
+$450/week x 50 weeks/year = $22,500/year
+
+Now, let's add her earnings from teaching and coaching to find her total annual salary:
+$35,000/year + $22,500/year = $57,500/year
+
+#### 57,500"
+gsm8k-main-test-0024,26,nf4_parse_failure;nf4_strict_vs_flexible;int8_parse_failure;int8_strict_vs_flexible,26,,False,26,,False,"To find the original price, we need to set up an equation. Let's call the original price ""x"".
+
+Since Kyle got a 25% discount, he paid 75% of the original price (100% - 25% = 75%). We know that 75% of the original price is equal to $19.50.
+
+We can write this as an equation: 0.75x = 19.50
+
+To solve for x, we need to divide both sides by 0.75.
+
+x = 19.50 / 0.75
+x = 26
+
+So, the original price of the book was $26.","To find the original price of the book, we need to set up an equation. Let's call the original price ""x"".
+
+Since Kyle got a 25% discount, he paid 75% of the original price (100% - 25% = 75%). We know that 75% of the original price is equal to $19.50. We can write this as an equation:
+
+0.75x = 19.50
+
+To solve for x, we need to divide both sides of the equation by 0.75:
+
+x = 19.50 / 0.75
+x = 26
+
+So, the original price of the book was $26."
+gsm8k-main-test-0031,80,discordant_strict;nf4_parse_failure;nf4_strict_vs_flexible,80,,False,80,80,False,"To find the average guess, we need to calculate the total number of guesses and then divide by the number of guesses.
+
+The first guess is 80.
+
+The second guess is 20 more than half the first one. Half of 80 is 40, and 20 more than that is 60.
+
+The third guess is 25% more than the first one. 25% of 80 is 20, and 25% more than that is 100.
+
+Now, we add up all the guesses: 80 + 60 + 100 = 240.
+
+There are 3 guesses, so we divide the total by 3: 240 / 3 = 80.
+
+The final answer is: 000 <80>","To find the average guess, we need to calculate the total number of guesses and divide it by the number of guesses.
+
+Guess 1: 80
+Guess 2: 20 more than half of 80, which is 20 + (80/2) = 20 + 40 = 60
+Guess 3: 25% more than 80, which is 80 + (80 x 0.25) = 80 + 20 = 100
+
+Now, let's add up the guesses: 80 + 60 + 100 = 240
+
+There are 3 guesses, so we'll divide the total by 3 to find the average: 240 / 3 = 80
+
+The final answer is: ###### 80"
+gsm8k-main-test-0032,35,nf4_parse_failure;nf4_strict_vs_flexible;int8_parse_failure;int8_strict_vs_flexible,35,,False,35,,False,"To find the total hours spent taking care of dogs per day, we need to multiply the number of dogs by the time each dog takes per day.
+
+10 dogs * 0.5 hours/dog = 5 hours/day
+
+Since there are 7 days in a week, we multiply the daily hours by 7 to find the total hours spent taking care of dogs per week.
+
+5 hours/day * 7 days/week = 35 hours/week
+
+35 <number>","To find the total hours John spends taking care of dogs per day, we need to multiply the number of dogs by the time each dog takes to be walked and taken care of.
+
+10 dogs * 0.5 hours/dog = 5 hours/day
+
+Since there are 7 days in a week, we multiply the daily hours by 7 to find the total hours per week.
+
+5 hours/day * 7 days/week = 35 hours/week
+
+35"

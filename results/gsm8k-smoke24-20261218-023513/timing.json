@@ -1,0 +1,314 @@
+{
+  "nf4": {
+    "load_seconds": 9.1,
+    "items": [
+      {
+        "id": "gsm8k-main-test-0017",
+        "prompt_tokens": 94,
+        "generated_tokens": 149,
+        "seconds": 9.87
+      },
+      {
+        "id": "gsm8k-main-test-0024",
+        "prompt_tokens": 78,
+        "generated_tokens": 136,
+        "seconds": 6.75
+      },
+      {
+        "id": "gsm8k-main-test-0031",
+        "prompt_tokens": 102,
+        "generated_tokens": 152,
+        "seconds": 7.63
+      },
+      {
+        "id": "gsm8k-main-test-0032",
+        "prompt_tokens": 82,
+        "generated_tokens": 98,
+        "seconds": 5.92
+      },
+      {
+        "id": "gsm8k-main-test-0059",
+        "prompt_tokens": 72,
+        "generated_tokens": 92,
+        "seconds": 6.18
+      },
+      {
+        "id": "gsm8k-main-test-0060",
+        "prompt_tokens": 78,
+        "generated_tokens": 138,
+        "seconds": 8.97
+      },
+      {
+        "id": "gsm8k-main-test-0067",
+        "prompt_tokens": 93,
+        "generated_tokens": 133,
+        "seconds": 8.73
+      },
+      {
+        "id": "gsm8k-main-test-0070",
+        "prompt_tokens": 91,
+        "generated_tokens": 226,
+        "seconds": 14.98
+      },
+      {
+        "id": "gsm8k-main-test-0088",
+        "prompt_tokens": 76,
+        "generated_tokens": 125,
+        "seconds": 8.2
+      },
+      {
+        "id": "gsm8k-main-test-0093",
+        "prompt_tokens": 116,
+        "generated_tokens": 208,
+        "seconds": 13.67
+      },
+      {
+        "id": "gsm8k-main-test-0111",
+        "prompt_tokens": 110,
+        "generated_tokens": 234,
+        "seconds": 15.1
+      },
+      {
+        "id": "gsm8k-main-test-0125",
+        "prompt_tokens": 157,
+        "generated_tokens": 193,
+        "seconds": 13.04
+      },
+      {
+        "id": "gsm8k-main-test-0126",
+        "prompt_tokens": 95,
+        "generated_tokens": 153,
+        "seconds": 10.3
+      },
+      {
+        "id": "gsm8k-main-test-0131",
+        "prompt_tokens": 73,
+        "generated_tokens": 110,
+        "seconds": 7.45
+      },
+      {
+        "id": "gsm8k-main-test-0134",
+        "prompt_tokens": 69,
+        "generated_tokens": 95,
+        "seconds": 6.17
+      },
+      {
+        "id": "gsm8k-main-test-0144",
+        "prompt_tokens": 174,
+        "generated_tokens": 281,
+        "seconds": 18.51
+      },
+      {
+        "id": "gsm8k-main-test-0153",
+        "prompt_tokens": 145,
+        "generated_tokens": 277,
+        "seconds": 18.28
+      },
+      {
+        "id": "gsm8k-main-test-0174",
+        "prompt_tokens": 140,
+        "generated_tokens": 235,
+        "seconds": 15.63
+      },
+      {
+        "id": "gsm8k-main-test-0197",
+        "prompt_tokens": 87,
+        "generated_tokens": 108,
+        "seconds": 7.3
+      },
+      {
+        "id": "gsm8k-main-test-0210",
+        "prompt_tokens": 139,
+        "generated_tokens": 512,
+        "seconds": 33.77
+      },
+      {
+        "id": "gsm8k-main-test-0222",
+        "prompt_tokens": 69,
+        "generated_tokens": 128,
+        "seconds": 8.73
+      },
+      {
+        "id": "gsm8k-main-test-0226",
+        "prompt_tokens": 106,
+        "generated_tokens": 160,
+        "seconds": 10.86
+      },
+      {
+        "id": "gsm8k-main-test-0227",
+        "prompt_tokens": 149,
+        "generated_tokens": 192,
+        "seconds": 12.48
+      },
+      {
+        "id": "gsm8k-main-test-0229",
+        "prompt_tokens": 126,
+        "generated_tokens": 154,
+        "seconds": 10.48
+      }
+    ],
+    "peak_allocated_mib": 5876
+  },
+  "int8": {
+    "load_seconds": 10.6,
+    "items": [
+      {
+        "id": "gsm8k-main-test-0017",
+        "prompt_tokens": 94,
+        "generated_tokens": 181,
+        "seconds": 31.32
+      },
+      {
+        "id": "gsm8k-main-test-0024",
+        "prompt_tokens": 78,
+        "generated_tokens": 141,
+        "seconds": 23.17
+      },
+      {
+        "id": "gsm8k-main-test-0031",
+        "prompt_tokens": 102,
+        "generated_tokens": 159,
+        "seconds": 26.83
+      },
+      {
+        "id": "gsm8k-main-test-0032",
+        "prompt_tokens": 82,
+        "generated_tokens": 96,
+        "seconds": 14.17
+      },
+      {
+        "id": "gsm8k-main-test-0059",
+        "prompt_tokens": 72,
+        "generated_tokens": 141,
+        "seconds": 16.43
+      },
+      {
+        "id": "gsm8k-main-test-0060",
+        "prompt_tokens": 78,
+        "generated_tokens": 164,
+        "seconds": 18.96
+      },
+      {
+        "id": "gsm8k-main-test-0067",
+        "prompt_tokens": 93,
+        "generated_tokens": 142,
+        "seconds": 16.15
+      },
+      {
+        "id": "gsm8k-main-test-0070",
+        "prompt_tokens": 91,
+        "generated_tokens": 223,
+        "seconds": 25.98
+      },
+      {
+        "id": "gsm8k-main-test-0088",
+        "prompt_tokens": 76,
+        "generated_tokens": 136,
+        "seconds": 15.59
+      },
+      {
+        "id": "gsm8k-main-test-0093",
+        "prompt_tokens": 116,
+        "generated_tokens": 239,
+        "seconds": 28.01
+      },
+      {
+        "id": "gsm8k-main-test-0111",
+        "prompt_tokens": 110,
+        "generated_tokens": 305,
+        "seconds": 34.47
+      },
+      {
+        "id": "gsm8k-main-test-0125",
+        "prompt_tokens": 157,
+        "generated_tokens": 171,
+        "seconds": 18.74
+      },
+      {
+        "id": "gsm8k-main-test-0126",
+        "prompt_tokens": 95,
+        "generated_tokens": 121,
+        "seconds": 13.45
+      },
+      {
+        "id": "gsm8k-main-test-0131",
+        "prompt_tokens": 73,
+        "generated_tokens": 76,
+        "seconds": 8.32
+      },
+      {
+        "id": "gsm8k-main-test-0134",
+        "prompt_tokens": 69,
+        "generated_tokens": 163,
+        "seconds": 18.4
+      },
+      {
+        "id": "gsm8k-main-test-0144",
+        "prompt_tokens": 174,
+        "generated_tokens": 201,
+        "seconds": 22.72
+      },
+      {
+        "id": "gsm8k-main-test-0153",
+        "prompt_tokens": 145,
+        "generated_tokens": 283,
+        "seconds": 32.1
+      },
+      {
+        "id": "gsm8k-main-test-0174",
+        "prompt_tokens": 140,
+        "generated_tokens": 178,
+        "seconds": 19.68
+      },
+      {
+        "id": "gsm8k-main-test-0197",
+        "prompt_tokens": 87,
+        "generated_tokens": 81,
+        "seconds": 9.17
+      },
+      {
+        "id": "gsm8k-main-test-0210",
+        "prompt_tokens": 139,
+        "generated_tokens": 301,
+        "seconds": 33.49
+      },
+      {
+        "id": "gsm8k-main-test-0222",
+        "prompt_tokens": 69,
+        "generated_tokens": 120,
+        "seconds": 13.22
+      },
+      {
+        "id": "gsm8k-main-test-0226",
+        "prompt_tokens": 106,
+        "generated_tokens": 215,
+        "seconds": 23.92
+      },
+      {
+        "id": "gsm8k-main-test-0227",
+        "prompt_tokens": 149,
+        "generated_tokens": 318,
+        "seconds": 35.86
+      },
+      {
+        "id": "gsm8k-main-test-0229",
+        "prompt_tokens": 126,
+        "generated_tokens": 272,
+        "seconds": 29.95
+      }
+    ],
+    "peak_allocated_mib": 5963
+  },
+  "estimate": {
+    "nf4": {
+      "seconds_per_item": 11.6,
+      "tokens_per_second": 15.4,
+      "estimated_minutes_for_96": 18.8
+    },
+    "int8": {
+      "seconds_per_item": 22.1,
+      "tokens_per_second": 8.4,
+      "estimated_minutes_for_96": 35.5
+    }
+  }
+}

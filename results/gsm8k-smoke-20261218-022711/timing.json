@@ -1,0 +1,74 @@
+{
+  "nf4": {
+    "load_seconds": 9.6,
+    "items": [
+      {
+        "id": "gsm8k-main-test-0017",
+        "prompt_tokens": 94,
+        "generated_tokens": 149,
+        "seconds": 10.06
+      },
+      {
+        "id": "gsm8k-main-test-0024",
+        "prompt_tokens": 78,
+        "generated_tokens": 136,
+        "seconds": 7.17
+      },
+      {
+        "id": "gsm8k-main-test-0031",
+        "prompt_tokens": 102,
+        "generated_tokens": 152,
+        "seconds": 7.64
+      },
+      {
+        "id": "gsm8k-main-test-0032",
+        "prompt_tokens": 82,
+        "generated_tokens": 98,
+        "seconds": 5.1
+      }
+    ],
+    "peak_allocated_mib": 5868
+  },
+  "int8": {
+    "load_seconds": 9.6,
+    "items": [
+      {
+        "id": "gsm8k-main-test-0017",
+        "prompt_tokens": 94,
+        "generated_tokens": 181,
+        "seconds": 21.42
+      },
+      {
+        "id": "gsm8k-main-test-0024",
+        "prompt_tokens": 78,
+        "generated_tokens": 141,
+        "seconds": 15.06
+      },
+      {
+        "id": "gsm8k-main-test-0031",
+        "prompt_tokens": 102,
+        "generated_tokens": 159,
+        "seconds": 17.65
+      },
+      {
+        "id": "gsm8k-main-test-0032",
+        "prompt_tokens": 82,
+        "generated_tokens": 96,
+        "seconds": 10.92
+      }
+    ],
+    "peak_allocated_mib": 5969
+  },
+  "estimate": {
+    "nf4": {
+      "seconds_per_item": 7.5,
+      "tokens_per_second": 17.9,
+      "estimated_minutes_for_96": 12.1
+    },
+    "int8": {
+      "seconds_per_item": 16.3,
+      "tokens_per_second": 8.9,
+      "estimated_minutes_for_96": 26.2
+    }
+  }
+}
